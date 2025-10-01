@@ -1,0 +1,132 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASSIGNMENT 8</title>
+    <script src="app.js"></script>
+
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+        }
+        button {
+            cursor: pointer;
+        }
+/*  */
+
+   #editFormContainer {
+            display: none; /* Hidden by default */
+            margin-top: 20px;
+            border: 1px solid #ccc;
+            padding: 15px;
+        }
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+        }
+        /*  */
+
+
+    </style>
+</head>
+<body>
+    <h1>Student Records</h1>
+    <table id="studentTable">
+        <thead>
+            <tr>
+                <th>Index</th>
+                <th>Name</th>
+                <th>Class</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+
+<h1>Simple Counter</h1>
+    <p>Counter Value: <span id="counterDisplay">0</span></p>
+    <button id="increaseButton">Increase</button>
+    <button id="decreaseButton">Decrease</button>  
+    
+    <!--  -->
+
+ <h1>Signup Form</h1>
+    <form id="signupForm">
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h2>Submitted Data</h2>
+    <div id="displayData"></div>
+
+<!--  -->
+
+    <div id="itemContent">
+    <p>
+      <span id="partialDetails">This is a summary of the item details... </span>
+      <span id="fullDetails">Here are the complete and extensive details of the item, which are initially hidden.</span>
+    </p>
+    <button onclick="toggleDetails()">Read More</button>
+  </div>
+
+<!--  -->
+
+ <h1>Student Details Management</h1>
+
+    <form id="studentForm">
+        <label for="studentName">Name:</label><br>
+        <input type="text" id="studentName" name="studentName" required><br>
+        <label for="studentId">ID:</label><br>
+        <input type="text" id="studentId" name="studentId" required><br>
+        <label for="studentGrade">Grade:</label><br>
+        <input type="text" id="studentGrade" name="studentGrade" required><br><br>
+        <button type="submit">Add Student</button>
+    </form>
+
+    <h2>Student List</h2>
+    <table id="studentTable">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>ID</th>
+                <th>Grade</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Student rows will be added here by JavaScript -->
+        </tbody>
+    </table>
+
+    <div id="editFormContainer">
+        <h3>Edit Student</h3>
+        <form id="editStudentForm">
+            <input type="hidden" id="editIndex">
+            <label for="editStudentName">Name:</label><br>
+            <input type="text" id="editStudentName" name="editStudentName" required><br>
+            <label for="editStudentId">ID:</label><br>
+            <input type="text" id="editStudentId" name="editStudentId" required><br>
+            <label for="editStudentGrade">Grade:</label><br>
+            <input type="text" id="editStudentGrade" name="editStudentGrade" required><br><br>
+            <button type="submit">Save Changes</button>
+            <button type="button" onclick="hideEditForm()">Cancel</button>
+        </form>
+    </div>
+
+<!--  -->
+
+</body>
+</html>
